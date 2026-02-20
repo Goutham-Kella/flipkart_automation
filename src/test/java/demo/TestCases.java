@@ -139,6 +139,7 @@ public class TestCases extends ExcelDataProvider{ // Lets us read the data
 
                 WebElement News = driver.findElement(By.xpath("//a[@title='News']"));
                 News.click();
+                Thread.sleep(2000);
 
                 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
                 wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("(//*[@id='home-content-text']/span)[1]")));
@@ -171,6 +172,7 @@ public class TestCases extends ExcelDataProvider{ // Lets us read the data
                 }
 
                 System.out.println("Total Likes: " + likes_count);
+                Thread.sleep(2000);
 
         }
 
